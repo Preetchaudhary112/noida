@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover premium eyeglasses and sunglasses at Malik Opticals, AVJ Heights, Greater Noida.">
+  <title>Malik Opticals | See the World in Style</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top-strip">PREMIUM EYEWEAR • PERSONAL STYLE • VISIT US AT AVJ HEIGHTS, GREATER NOIDA</div>
+
+  <header class="navbar">
+    <a class="logo" href="#home">MALIK <span>OPTICALS</span><small>SEE THE WORLD IN STYLE</small></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#categories">Categories</a></li>
+      <li><a href="#products">Collection</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="cart-trigger" id="openCart" aria-label="Open shopping cart">🛒 Cart <span id="cartCount">0</span></button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">Discover your perfect look</span>
+        <h1>SEE THE WORLD<br><span>IN STYLE.</span></h1>
+        <p>Find eyewear that matches your vision and your personality. Explore stylish eyeglasses and sunglasses at Malik Opticals.</p>
+        <div class="hero-buttons">
+          <a href="#products" class="btn">EXPLORE COLLECTION →</a>
+          <a href="#contact" class="btn btn-outline">VISIT OUR STORE</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-row">
+      <div class="trust-item"><span>✦</span>Style for Every Face</div>
+      <div class="trust-item"><span>◈</span>Quality & Comfort</div>
+      <div class="trust-item"><span>◎</span>Friendly Optical Guidance</div>
+    </div>
+
+    <section id="categories">
+      <div class="section-heading">
+        <span class="kicker">Find your style</span>
+        <h2>Shop by Category</h2>
+        <p>From everyday essentials to statement-making shades, discover eyewear for every occasion.</p>
+      </div>
+      <div class="category-grid">
+        <a class="category-card" href="#products" data-category-link="Eyeglasses">
+          <img loading="lazy" src="https://www.warbyparker.com/learn/wp-content/uploads/2026/04/FINAL_06_Keiko_M_2403_COMP_150dpi_sRGB-1.jpg" alt="Modern metal eyeglasses">
+          <h3>Classic Eyeglasses<small>Everyday style, timeless comfort</small></h3>
+        </a>
+        <a class="category-card" href="#products" data-category-link="Sunglasses">
+          <img loading="lazy" src="https://media.jimmychoo.com/image/upload/w_800,c_scale,q_auto:best,f_auto,dpr_2.0,h_1000/ROWPROD_CONTENT/2026/homepage/wk29/d-2x2-sunglasses-plp-cs1.jpg" alt="Designer sunglasses">
+          <h3>Designer Sunglasses<small>Own the sunshine</small></h3>
+        </a>
+        <a class="category-card" href="#products" data-category-link="Eyeglasses">
+          <img loading="lazy" src="https://www.specsmakers.in/cdn/shop/files/Artboard_1_442bc65c-6e23-4663-af56-68c07e8124fd.webp?v=1788181919&width=1600" alt="Modern eyewear frames">
+          <h3>Modern Frames<small>Find the frame that feels like you</small></h3>
+        </a>
+        <a class="category-card" href="#products" data-category-link="Sunglasses">
+          <img loading="lazy" src="https://assets.myntassets.com/w_200,q_50,,dpr_3,fl_progressive,f_webp/assets/images/2026/JULY/27/qO1eeXmO_92594a2d532c49fe9e1858eee113dc36.jpg" alt="Fashion sunglasses">
+          <h3>Fashion Shades<small>Make it your look</small></h3>
+        </a>
+      </div>
+    </section>
+
+    <section id="products">
+      <div class="section-heading">
+        <span class="kicker">The Malik edit</span>
+        <h2>Our Premium Collection</h2>
+        <p>Explore our curated eyeglasses and sunglasses collection. Visit our store to find your perfect fit.</p>
+      </div>
+      <div class="shop-toolbar">
+        <div class="filter-buttons" id="filterButtons">
+          <button class="filter-btn active" data-filter="All">All</button>
+          <button class="filter-btn" data-filter="Eyeglasses">Eyeglasses</button>
+          <button class="filter-btn" data-filter="Sunglasses">Sunglasses</button>
+        </div>
+        <input class="search-box" id="productSearch" type="search" placeholder="Search eyewear..." aria-label="Search products">
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section id="services">
+      <div class="section-heading">
+        <span class="kicker">More than eyewear</span>
+        <h2>Our Optical Services</h2>
+        <p>Helpful optical services and guidance, all in one place.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon">👁️</div><h3>Eye Testing</h3><p>Ask us about eye-testing availability and appointments.</p></article>
+        <article class="service-card"><div class="service-icon">👓</div><h3>Frame Selection</h3><p>Explore frame styles for different face shapes and preferences.</p></article>
+        <article class="service-card"><div class="service-icon">🔎</div><h3>Lens Options</h3><p>Get guidance on lens choices for your prescription and routine.</p></article>
+        <article class="service-card"><div class="service-icon">🛠️</div><h3>Fitting Assistance</h3><p>Ask our team about frame adjustment and fitting support.</p></article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-heading">
+        <span class="kicker">Come say hello</span>
+        <h2>Visit Malik Opticals</h2>
+        <p>Have a question or want to explore our collection? Get in touch directly on WhatsApp.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Store Information</h3>
+          <div class="contact-line"><b>Phone / WhatsApp</b><a href="tel:+919990218086" style="color:inherit;text-decoration:none">+91 99902 18086</a></div>
+          <div class="contact-line"><b>Shop Name</b>Malik Opticals</div>
+          <div class="contact-line"><b>Owner</b>Guddu Malik</div>
+          <div class="contact-line"><b>Address</b>AVJ Heights, Greater Noida, Uttar Pradesh, India</div>
+          <a class="btn" style="margin-top:8px" href="https://wa.me/919990218086" target="_blank" rel="noopener">CHAT ON WHATSAPP ↗</a>
+          <a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=AVJ+Heights+Greater+Noida">View AVJ Heights on Google Maps ↗</a>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <h3>Send an Enquiry</h3>
+          <input id="customerName" type="text" placeholder="Your name" required>
+          <input id="customerPhone" type="tel" placeholder="Phone number (e.g. 99902 18086)" required>
+          <input id="customerEmail" type="email" placeholder="Email address (optional)">
+          <textarea id="customerMessage" placeholder="How can we help you?" required></textarea>
+          <button class="btn" type="submit">SEND ON WHATSAPP →</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-image">
+        <img loading="lazy" src="https://topvisioninstore.com/cdn/shop/files/Eyewear_display_optician.jpg?v=1758018489&width=2736" alt="Eyewear boutique display">
+        <div class="about-badge">Your Vision, Our Priority</div>
+      </div>
+      <div>
+        <span class="kicker">A little about us</span>
+        <h2>Good vision.<br>Great confidence.</h2>
+        <p>Welcome to Malik Opticals, your neighbourhood destination for stylish eyeglasses and sunglasses. We believe eyewear should feel comfortable, look great and fit your everyday life.</p>
+        <p>Drop by our store and let us help you explore frames and lens options that suit your needs and personal style.</p>
+        <div class="about-details">
+          <span class="detail-pill">Owner: Guddu Malik</span>
+          <span class="detail-pill">AVJ Heights, Greater Noida</span>
+        </div>
+        <a href="#contact" class="btn">FIND OUR STORE →</a>
+      </div>
+    </section>
+
+    <section class="why-us">
+      <div class="section-heading">
+        <span class="kicker">The Malik difference</span>
+        <h2>Why Choose Malik Opticals?</h2>
+        <p>A friendly local optical store focused on style, comfort and helpful service.</p>
+      </div>
+      <div class="why-grid">
+        <article class="why-card"><strong>✦ Carefully Selected Styles</strong><p>Discover eyewear options for daily wear, work and special occasions.</p></article>
+        <article class="why-card"><strong>◈ Personal Guidance</strong><p>Get help exploring frames and lens options that suit your needs.</p></article>
+        <article class="why-card"><strong>◎ Convenient Location</strong><p>Visit Malik Opticals at AVJ Heights, Greater Noida.</p></article>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div class="section-heading">
+        <span class="kicker">Customer stories</span>
+        <h2>What Customers Say</h2>
+        <p>Sample testimonial cards for your website. Replace these with genuine customer reviews after approval.</p>
+      </div>
+      <div class="review-grid">
+        <article class="review-card"><div class="stars">★★★★★</div><p>“Great collection and a welcoming shopping experience. I found a frame that suits my style.”</p><strong>— Customer Review</strong></article>
+        <article class="review-card"><div class="stars">★★★★★</div><p>“Helpful guidance while choosing eyewear. The store has options worth exploring.”</p><strong>— Customer Review</strong></article>
+        <article class="review-card"><div class="stars">★★★★★</div><p>“A convenient place to explore everyday glasses and sunglasses in Greater Noida.”</p><strong>— Customer Review</strong></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#home">MALIK <span>OPTICALS</span><small>SEE THE WORLD IN STYLE</small></a>
+    <p>Premium Eyewear • AVJ Heights, Greater Noida</p>
+    <p>© <span id="year"></span> Malik Opticals. All Rights Reserved.</p>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="cart-head"><h3>Your Shopping Cart</h3><button class="close-cart" id="closeCart" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-total">
+      <div><span>Total Items</span><span id="cartTotalItems">0</span></div>
+      <button class="btn" id="whatsappOrder">ENQUIRE ON WHATSAPP →</button>
+    </div>
+  </aside>
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
